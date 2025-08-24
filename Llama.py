@@ -4,7 +4,6 @@ from pydantic import BaseModel
 import requests
 import fitz  # PyMuPDF
 import os
-from dotenv import load_dotenv
 
 # Initialize FastAPI
 app = FastAPI()
@@ -19,7 +18,7 @@ app.add_middleware(
 )
 
 # Groq API configuration
-API_KEY = os.getenv("GROQ_API_KEY")
+API_KEY = "rgbgg123"
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 MODEL_NAME = "llama3-70b-8192"
 
