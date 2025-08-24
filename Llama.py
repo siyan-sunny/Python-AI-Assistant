@@ -19,8 +19,7 @@ app.add_middleware(
 
 # Groq API configuration
 
-GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
-MODEL_NAME = "llama3-70b-8192"
+
 
 # Path to your resume PDF on the server
 RESUME_PATH = "/app/resume.pdf"
