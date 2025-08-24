@@ -18,7 +18,7 @@ app.add_middleware(
 )
 
 # Groq API configuration
-API_KEY = "rgbgg123"
+
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 MODEL_NAME = "llama3-70b-8192"
 
