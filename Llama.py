@@ -4,6 +4,7 @@ from pydantic import BaseModel
 import requests
 import fitz  # PyMuPDF
 import os
+from dotenv import load_dotenv
 
 # Initialize FastAPI
 app = FastAPI()
